@@ -1,36 +1,64 @@
-![Priyanshu Shukla — Software quality, test automation and data engineering](assets/engineering-banner.svg)
+<!-- Public portfolio: concise, evidence-first, and safe to share. -->
+![Priyanshu Shukla | Software Engineering Portfolio](assets/engineering-banner.svg)
 
-## About me
+# Priyanshu Shukla
 
-B.Tech graduate focused on **software engineering, SDET / QA automation, and data analytics**. My portfolio explores reliable applications, reproducible test automation, data validation, and clear engineering documentation.
+**B.Tech graduate · Software Engineering · QA Automation / SDET · Data Analytics**
 
-`Java` · `Python` · `SQL` · `Git` · `GitHub Actions`
+Building practical engineering skills through AI-assisted learning projects, with a focus on clean code, reliable software, automated tests, and reproducible results.
 
-## Featured engineering projects
+`Java` · `Python` · `SQL` · `JavaScript` · `Git` · `GitHub Actions`
 
-| Project | What it demonstrates | Explore |
-| --- | --- | --- |
-| **ShadowQA** — Software Migration & Differential Testing | Automated checks across API, SQL and browser UI. CI executed **150 checks** per fixture: 44 faulty-run failures, then **150/150 passed** in the fixed run. | [Live dashboard](https://priyanshuk9849.github.io/shadowqa-sdet/) · [Source](https://github.com/priyanshuk9849/shadowqa-sdet) · [CI evidence](https://github.com/priyanshuk9849/shadowqa-sdet/actions/runs/51407172174) |
-| **TestForge** — Source-to-Test Automation | Python/FastAPI extracts API route candidates from public GitHub repositories, runs bounded website QA, exports regression suites, and generates advisory suggestions with local Hugging Face inference. Verified on seven public practice websites and five synthetic fixtures. | [Live demo](https://priyanshuk9849.github.io/testforge-sdet/) · [Source](https://github.com/priyanshuk9849/testforge-sdet) · [Test evidence](https://github.com/priyanshuk9849/testforge-sdet/blob/main/reports/VERIFICATION.md) · [CI](https://github.com/priyanshuk9849/testforge-sdet/actions) |
-| **FinSight Intelligence** — Financial Risk Analytics | SQL and Pandas reconcile 12,000 fictional invoices; transparent rules flag 340 review cases, with interactive evidence and CSV reporting. | [Live dashboard](https://priyanshuk9849.github.io/data-analytics-portfolio/finsight/) · [Source](https://github.com/priyanshuk9849/data-analytics-portfolio/tree/main/finsight) |
-| **Retail Sales & Revenue Analytics** | Python, SQL and Matplotlib analyze 400 synthetic orders with regional, category and monthly KPI reporting. | [Live dashboard](https://priyanshuk9849.github.io/data-analytics-portfolio/#retail) · [Source](https://github.com/priyanshuk9849/data-analytics-portfolio/tree/main/retail_sales) |
+## Featured projects
 
-## Portfolio technology stack
+### 01 · VELORA Fashion — AI-assisted e-commerce
+A responsive fashion storefront with a 360-listing fictional catalogue, product search, wishlist, cart, demo checkout, and optional virtual try-on.
 
-| Focus | Technologies and methods demonstrated |
-| --- | --- |
-| Software quality | Java HTTP client, Python/FastAPI, Playwright, API assertions, SQL integrity checks, regression testing |
-| Data analysis | Python, Pandas, SQLite, SQL joins, CTEs, window functions, reconciliation |
-| Web & reporting | HTML, CSS, JavaScript, Matplotlib, CSV/JSON, interactive reporting |
-| Engineering workflow | Git, GitHub Actions, automated quality gates, reproducible fixtures and evidence |
+**Stack:** HTML · CSS · JavaScript · ONNX Runtime Web  
+[**Live website ↗**](https://priyanshuk9849.github.io/velora-fashion/) · [Source code](https://github.com/priyanshuk9849/velora-fashion) · [Documentation](https://github.com/priyanshuk9849/velora-fashion#readme)
 
-## Engineering principles
+### 02 · TravelFlow QA — Java Selenium framework
+Page Object Model test automation for a travel-booking practice application. Includes navigation, search, validation, booking and cancellation scenarios, with actual local Chrome execution reports.
 
-- Verify behavior, not just implementation.
-- Show expected vs. actual evidence and keep failures reproducible.
-- Prefer deterministic tests, independent data checks and readable documentation.
-- Use synthetic data; protect real customer information.
+**Stack:** Java · Selenium WebDriver · TestNG · Maven  
+[Source code](https://github.com/priyanshuk9849/travelflow-qa-selenium) · [53/53 verified local checks](https://github.com/priyanshuk9849/travelflow-qa-selenium/blob/main/docs/verified-run/summary.md) · [CI workflow](https://github.com/priyanshuk9849/travelflow-qa-selenium/actions)
 
-**Open to entry-level software engineering, SDET, QA automation and data analytics opportunities.**
+### 03 · ShadowQA — Migration & differential testing
+Compare legacy and migrated applications with independent API contracts, database integrity checks, browser checks, and an evidence-based release gate.
 
-> Portfolio projects are AI-assisted guided learning labs with synthetic data. Test results and dashboards are reproducible from the linked code; they do not represent client work or production financial results.
+**Stack:** Java HTTP Client · Python · SQLite · Playwright  
+[Dashboard ↗](https://priyanshuk9849.github.io/shadowqa-sdet/) · [Source code](https://github.com/priyanshuk9849/shadowqa-sdet) · [CI runs](https://github.com/priyanshuk9849/shadowqa-sdet/actions)
+
+### 04 · TestForge — Source-to-test automation
+A quality workspace for bounded website checks, API route discovery, regression suite generation and evidence reports, with optional local open-weight AI advisory.
+
+**Stack:** Python · FastAPI · Playwright · Hugging Face  
+[Interactive demo ↗](https://priyanshuk9849.github.io/testforge-sdet/) · [Source code](https://github.com/priyanshuk9849/testforge-sdet) · [Verification](https://github.com/priyanshuk9849/testforge-sdet/blob/main/reports/VERIFICATION.md)
+
+### 05 · Data Analytics Portfolio
+Three practice case studies: financial reconciliation and risk analytics, retail sales KPIs, and payment data quality. SQL and Python analysis use synthetic datasets.
+
+**Stack:** Python · Pandas · SQL · SQLite · Matplotlib  
+[FinSight dashboard ↗](https://priyanshuk9849.github.io/data-analytics-portfolio/finsight/) · [Retail dashboard ↗](https://priyanshuk9849.github.io/data-analytics-portfolio/#retail) · [Source code](https://github.com/priyanshuk9849/data-analytics-portfolio)
+
+## Engineering focus
+
+| Area | Portfolio technologies and practices |
+| :--- | :--- |
+| Software development | Java, Python, REST APIs, HTML/CSS/JavaScript |
+| Software quality | Selenium, TestNG, Playwright, API testing, regression testing, Page Object Model |
+| Data | SQL, SQLite, Pandas, data validation and reconciliation |
+| Developer workflow | Git, GitHub Actions, test evidence, reproducible fixtures |
+
+## How I approach projects
+
+- Build a runnable foundation, then validate behavior with repeatable tests.
+- Document scope, architecture, setup instructions and known limitations.
+- Use controlled test fixtures and synthetic data, not private customer records.
+- Review and explain AI-assisted code before relying on it.
+
+**Open to entry-level software engineering, QA/SDET and data analytics opportunities.**
+
+[Explore all public repositories ↗](https://github.com/priyanshuk9849?tab=repositories)
+
+> Portfolio projects are AI-assisted guided learning labs. Demonstrations and test evidence are from the linked projects and synthetic fixtures; they are not claims of employment, client delivery, production readiness or independent authorship.

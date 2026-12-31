@@ -1,64 +1,52 @@
-<!-- Public portfolio: concise, evidence-first, and safe to share. -->
-![Priyanshu Shukla | Software Engineering Portfolio](assets/engineering-banner.svg)
+![Priyanshu Shukla | Engineering portfolio](assets/engineering-banner.svg)
 
 # Priyanshu Shukla
 
-**B.Tech graduate · Software Engineering · QA Automation / SDET · Data Analytics**
+B.Tech graduate exploring **software development, quality engineering and data analytics**.
 
-Building practical engineering skills through AI-assisted learning projects, with a focus on clean code, reliable software, automated tests, and reproducible results.
+My portfolio focuses on practical applications, API development, automated testing and reproducible technical evidence.
 
 `Java` · `Python` · `SQL` · `JavaScript` · `Git` · `GitHub Actions`
 
-## Featured projects
+## Featured software projects
 
-### 01 · VELORA Fashion — AI-assisted e-commerce
-A responsive fashion storefront with a 360-listing fictional catalogue, product search, wishlist, cart, demo checkout, and optional virtual try-on.
+**VELORA — Fashion Commerce**  
+Responsive storefront featuring a searchable catalog, shopping workflows and optional AI styling.  
+[Live demo](https://priyanshuk9849.github.io/velora-fashion/) · [Repository](https://github.com/priyanshuk9849/velora-fashion)
 
-**Stack:** HTML · CSS · JavaScript · ONNX Runtime Web  
-[**Live website ↗**](https://priyanshuk9849.github.io/velora-fashion/) · [Source code](https://github.com/priyanshuk9849/velora-fashion) · [Documentation](https://github.com/priyanshuk9849/velora-fashion#readme)
+**ShipCraft — Application Builder**  
+Conversational requirements capture, schema-driven website generation and exportable application source.  
+[Interactive demo](https://priyanshuk9849.github.io/shipcraft-ai/) · [Repository](https://github.com/priyanshuk9849/shipcraft-ai)
 
-### 02 · TravelFlow QA — Java Selenium framework
-Page Object Model test automation for a travel-booking practice application. Includes navigation, search, validation, booking and cancellation scenarios, with actual local Chrome execution reports.
+**YatraNova — Travel Intelligence**  
+An India-first trip planner with itemized budget estimates, destination research and source-linked itineraries.  
+[Browser demo](https://priyanshuk9849.github.io/yatranova-demo/) · [Repository](https://github.com/priyanshuk9849/yatranova-demo)
 
-**Stack:** Java · Selenium WebDriver · TestNG · Maven  
-[Source code](https://github.com/priyanshuk9849/travelflow-qa-selenium) · [53/53 verified local checks](https://github.com/priyanshuk9849/travelflow-qa-selenium/blob/main/docs/verified-run/summary.md) · [CI workflow](https://github.com/priyanshuk9849/travelflow-qa-selenium/actions)
+## Quality engineering
 
-### 03 · ShadowQA — Migration & differential testing
-Compare legacy and migrated applications with independent API contracts, database integrity checks, browser checks, and an evidence-based release gate.
+**TravelFlow QA** — Java, Selenium, TestNG and Page Object Model automation for a controlled travel-booking application.  
+[Repository](https://github.com/priyanshuk9849/travelflow-qa-selenium) · [Execution evidence](https://github.com/priyanshuk9849/travelflow-qa-selenium/blob/main/docs/verified-run/summary.md)
 
-**Stack:** Java HTTP Client · Python · SQLite · Playwright  
-[Dashboard ↗](https://priyanshuk9849.github.io/shadowqa-sdet/) · [Source code](https://github.com/priyanshuk9849/shadowqa-sdet) · [CI runs](https://github.com/priyanshuk9849/shadowqa-sdet/actions)
+**ShadowQA** — API and database comparison for migration regression testing.  
+[Dashboard](https://priyanshuk9849.github.io/shadowqa-sdet/) · [Repository](https://github.com/priyanshuk9849/shadowqa-sdet)
 
-### 04 · TestForge — Source-to-test automation
-A quality workspace for bounded website checks, API route discovery, regression suite generation and evidence reports, with optional local open-weight AI advisory.
+**TestForge** — Functional QA, API contract discovery, suite generation and evidence exports.  
+[Interactive demo](https://priyanshuk9849.github.io/testforge-sdet/) · [Repository](https://github.com/priyanshuk9849/testforge-sdet)
 
-**Stack:** Python · FastAPI · Playwright · Hugging Face  
-[Interactive demo ↗](https://priyanshuk9849.github.io/testforge-sdet/) · [Source code](https://github.com/priyanshuk9849/testforge-sdet) · [Verification](https://github.com/priyanshuk9849/testforge-sdet/blob/main/reports/VERIFICATION.md)
+## Data analytics
 
-### 05 · Data Analytics Portfolio
-Three practice case studies: financial reconciliation and risk analytics, retail sales KPIs, and payment data quality. SQL and Python analysis use synthetic datasets.
+**Data Analytics Portfolio** — Financial reconciliation, retail reporting and payment data-quality investigations using SQL and Python.  
+[FinSight dashboard](https://priyanshuk9849.github.io/data-analytics-portfolio/finsight/) · [Repository](https://github.com/priyanshuk9849/data-analytics-portfolio)
 
-**Stack:** Python · Pandas · SQL · SQLite · Matplotlib  
-[FinSight dashboard ↗](https://priyanshuk9849.github.io/data-analytics-portfolio/finsight/) · [Retail dashboard ↗](https://priyanshuk9849.github.io/data-analytics-portfolio/#retail) · [Source code](https://github.com/priyanshuk9849/data-analytics-portfolio)
+## Engineering interests
 
-## Engineering focus
+- Java and Python application development
+- REST API design, relational databases and data validation
+- Selenium, TestNG, Playwright and regression automation
+- Developer tooling, reproducibility and responsible AI integration
 
-| Area | Portfolio technologies and practices |
-| :--- | :--- |
-| Software development | Java, Python, REST APIs, HTML/CSS/JavaScript |
-| Software quality | Selenium, TestNG, Playwright, API testing, regression testing, Page Object Model |
-| Data | SQL, SQLite, Pandas, data validation and reconciliation |
-| Developer workflow | Git, GitHub Actions, test evidence, reproducible fixtures |
+Open to entry-level software engineering, SDET and QA opportunities.
 
-## How I approach projects
+[All public repositories](https://github.com/priyanshuk9849?tab=repositories) · [GitHub activity](https://github.com/priyanshuk9849)
 
-- Build a runnable foundation, then validate behavior with repeatable tests.
-- Document scope, architecture, setup instructions and known limitations.
-- Use controlled test fixtures and synthetic data, not private customer records.
-- Review and explain AI-assisted code before relying on it.
-
-**Open to entry-level software engineering, QA/SDET and data analytics opportunities.**
-
-[Explore all public repositories ↗](https://github.com/priyanshuk9849?tab=repositories)
-
-> Portfolio projects are AI-assisted guided learning labs. Demonstrations and test evidence are from the linked projects and synthetic fixtures; they are not claims of employment, client delivery, production readiness or independent authorship.
+*AI-assisted portfolio projects and controlled demonstrations. Each repository documents its actual scope, test evidence and limitations. Synthetic business data is used where appropriate.*
